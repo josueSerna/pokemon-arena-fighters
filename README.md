@@ -10,7 +10,8 @@ instaladores/ZIP que descarga el launcher, más los créditos, la licencia y las
 > lo publiques en otros sitios. Es un proyecto de fans, gratuito y sin fines de lucro, que solo se prueba con un
 > grupo reducido de personas invitadas por el autor.
 
-> El código del juego vive en otro repositorio (privado). Este repositorio es **privado**.
+> El código del juego vive en otro repositorio (privado). Este repositorio es público solo para que el launcher pueda
+> descargar las Releases; eso no convierte al juego en algo de uso público (ver el aviso de arriba).
 
 ## Qué hay
 
