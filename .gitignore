@@ -1,0 +1,5 @@
+# Los ZIP/instaladores se publican como Release, no se versionan.
+*.zip
+*.exe
+*.pck
+dist/

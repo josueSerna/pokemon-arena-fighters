@@ -1,0 +1,29 @@
+BORRADOR — el autor debe revisarlo y decidir antes de publicar. No es asesoría legal.
+
+SIN PERMISOS TODAVÍA: el juego NO es de uso público hasta nuevo aviso. No lo compartas, no lo redistribuyas y no lo
+publiques en otros sitios. Falta la confirmación de licencia de Cobblemon y el permiso de los artistas de la música
+(ver CREDITS.md). Las condiciones de abajo son una propuesta para cuando haya permisos.
+
+Pokémon Arena Fighters
+Copyright (c) 2026 josueSerna
+
+Este repositorio contiene tres tipos de material con condiciones distintas:
+
+1) MATERIAL DE TERCEROS (Cobblemon, PokeBrawl, fuentes, música, marcas de Pokémon, etc.)
+   NO está cubierto por este archivo. Cada pieza conserva su propia licencia y sus propios dueños; ver CREDITS.md y la
+   carpeta licenses/. En particular, los clips de Cobblemon dentro de animations/ siguen las condiciones de Cobblemon
+   (según lo que dice PokeBrawl, CC BY-NC 3.0, solo uso no comercial y con atribución; pendiente de confirmar).
+
+2) ANIMACIONES PROPIAS (los clips marcados como "propios" en animations/MANIFEST.md, dentro de
+   animations/reworked/)
+   Propuesta: Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0),
+   https://creativecommons.org/licenses/by-nc/4.0/legalcode
+   Se pueden copiar y adaptar sin fines comerciales, dando crédito al autor. Esta licencia solo vale para los clips del
+   autor, no para los clips de Cobblemon que comparten el mismo archivo.
+
+3) EL JUEGO COMPILADO (archivos de las Releases)
+   Propuesta: gratis para jugar y compartir tal cual, solo para uso personal y no comercial. No se permite venderlo,
+   cobrar por él, monetizarlo ni redistribuir versiones modificadas. Todos los derechos no concedidos aquí quedan
+   reservados.
+
+EL MATERIAL SE ENTREGA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO.
